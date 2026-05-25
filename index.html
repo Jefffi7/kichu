@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birthday Surprise</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="effectsCanvas"></canvas>
+  <div class="bg-glow"></div>
+
+  <main class="app">
+  <section class="page active" id="page1">
+  <div class="card hero-card">
+      <p class="tag">A special birthday surprise</p>
+
+      <h1>HAPPY BIRTHDAY</h1>
+
+      <h2>Kichappa 😉</h2>
+
+      <button id="startBtn" class="primary-btn">
+        Start Surprise
+      </button>
+  </div>
+</section>
+
+    <section class="page" id="page2">
+      <div class="card wish-card">
+        <p class="tag">Happy Birthday</p>
+        <h1>Dear <span id="personName">Bro</span> 🎉</h1>
+        <p id="typedMessage" class="typed"></p>
+        <div class="btn-row">
+        </div>
+        <button id="memoriesBtn" class="primary-btn wide">Open Memories</button>
+      </div>
+    </section>
+
+    <section class="page" id="page3">
+      <div class="memory-layout">
+        <div class="memory-text">
+          <p class="tag">Beautiful Memories</p>
+          <h1>Moments<br>That Matter ✨</h1>
+          <p>Every picture has a memory, and every memory has a smile.</p>
+          <div class="btn-row left">
+            <button id="prevBtn" class="secondary-btn">Previous</button>
+            <button id="nextBtn" class="secondary-btn">Next</button>
+          </div>
+          <button id="finalBtn" class="primary-btn wide">Final Wish ❤️</button>
+        </div>
+
+        <div class="photo-frame">
+          <img id="slideImage" src="images/bro1.jpg" alt="Birthday memory" />
+          <div class="photo-count"><span id="photoNo">1</span> / 31</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="page4">
+      <div class="card final-card">
+        <p class="tag">With lots of love</p>
+        <h1>Happy Birthday <span id="finalName">Bro</span> ❤️</h1>
+        <p class="final-message">May your life be filled with happiness, success, love, peace, and unforgettable moments. Keep smiling always.</p>
+        <button id="restartBtn" class="secondary-btn">Replay</button>
+      </div>
+    </section>
+  </main>
+
+  <audio id="birthdayMusic" loop>
+    <source src="birthday.mp3" type="audio/mp3" />
+    heartsBurst();
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
